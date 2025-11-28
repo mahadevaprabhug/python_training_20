@@ -1,0 +1,15 @@
+INFO : 16_program_on_capturing_logs.py : 2025-11-28 16:29:03,952 : This is my info message
+DEBUG : 16_program_on_capturing_logs.py : 2025-11-28 16:29:03,952 : This is my debug message
+CRITICAL : 16_program_on_capturing_logs.py : 2025-11-28 16:29:03,952 : This is my critical message
+ERROR : 16_program_on_capturing_logs.py : 2025-11-28 16:29:03,952 : This is my error message
+WARNING : 16_program_on_capturing_logs.py : 2025-11-28 16:29:03,952 : This is my warning message
+INFO : 16_program_on_capturing_logs.py : 2025-11-28 16:29:03,952 : Reached try-block
+INFO : 16_program_on_capturing_logs.py : 2025-11-28 16:29:03,952 : opening file for writing
+INFO : 16_program_on_capturing_logs.py : 2025-11-28 16:29:03,952 : Reached except-block
+INFO : 16_program_on_capturing_logs.py : 2025-11-28 16:29:03,952 : In this block, we are handling only open() function error like file-not-found, permission error and so on
+ERROR : 16_program_on_capturing_logs.py : 2025-11-28 16:29:03,952 : Error Details : [Errno 2] No such file or directory: 'D:\\some\\wrong\\file.txt'
+INFO : 16_program_on_capturing_logs.py : 2025-11-28 16:29:03,952 : Reached finally-block
+INFO : 16_program_on_capturing_logs.py : 2025-11-28 16:29:03,953 : Closing file handle
+INFO : 16_program_on_capturing_logs.py : 2025-11-28 16:29:03,953 : Reached except-block
+INFO : 16_program_on_capturing_logs.py : 2025-11-28 16:29:03,953 : Not able to close file handle
+ERROR : 16_program_on_capturing_logs.py : 2025-11-28 16:29:03,953 : Error message is: name 'my_file_handle' is not defined
